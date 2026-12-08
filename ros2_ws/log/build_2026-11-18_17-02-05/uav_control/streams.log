@@ -1,0 +1,26 @@
+[1.388s] Invoking command in '/home/andrei/ros2_ws/src/uav_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/andrei/ros2_ws/build/uav_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andrei/ros2_ws/install/uav_control/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/uav_control build --build-base /home/andrei/ros2_ws/build/uav_control/build install --record /home/andrei/ros2_ws/build/uav_control/install.log --install-scripts $base/lib/uav_control --single-version-externally-managed install_data
+[1.888s] running egg_info
+[1.924s] writing ../../build/uav_control/uav_control.egg-info/PKG-INFO
+[1.925s] writing dependency_links to ../../build/uav_control/uav_control.egg-info/dependency_links.txt
+[1.925s] writing entry points to ../../build/uav_control/uav_control.egg-info/entry_points.txt
+[1.926s] writing requirements to ../../build/uav_control/uav_control.egg-info/requires.txt
+[1.927s] writing top-level names to ../../build/uav_control/uav_control.egg-info/top_level.txt
+[2.007s] reading manifest file '../../build/uav_control/uav_control.egg-info/SOURCES.txt'
+[2.011s] writing manifest file '../../build/uav_control/uav_control.egg-info/SOURCES.txt'
+[2.011s] running build
+[2.012s] running build_py
+[2.013s] copying uav_control/__init__.py -> /home/andrei/ros2_ws/build/uav_control/build/lib/uav_control
+[2.014s] copying uav_control/controller.py -> /home/andrei/ros2_ws/build/uav_control/build/lib/uav_control
+[2.014s] copying uav_control/py.typed -> /home/andrei/ros2_ws/build/uav_control/build/lib/uav_control
+[2.014s] running install
+[2.022s] running install_lib
+[2.062s] running install_data
+[2.063s] copying resource/uav_control -> /home/andrei/ros2_ws/install/uav_control/share/ament_index/resource_index/packages
+[2.064s] copying package.xml -> /home/andrei/ros2_ws/install/uav_control/share/uav_control
+[2.064s] running install_egg_info
+[2.099s] removing '/home/andrei/ros2_ws/install/uav_control/lib/python3.14/site-packages/uav_control-0.0.0-py3.14.egg-info' (and everything under it)
+[2.100s] Copying ../../build/uav_control/uav_control.egg-info to /home/andrei/ros2_ws/install/uav_control/lib/python3.14/site-packages/uav_control-0.0.0-py3.14.egg-info
+[2.103s] running install_scripts
+[2.283s] Installing controller script to /home/andrei/ros2_ws/install/uav_control/lib/uav_control
+[2.284s] writing list of installed files to '/home/andrei/ros2_ws/build/uav_control/install.log'
+[2.340s] Invoked command in '/home/andrei/ros2_ws/src/uav_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/andrei/ros2_ws/build/uav_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/andrei/ros2_ws/install/uav_control/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/uav_control build --build-base /home/andrei/ros2_ws/build/uav_control/build install --record /home/andrei/ros2_ws/build/uav_control/install.log --install-scripts $base/lib/uav_control --single-version-externally-managed install_data

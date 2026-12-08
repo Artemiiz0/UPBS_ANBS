@@ -1,0 +1,29 @@
+#Ignore folders:
+**/.qsys_edit/
+**/.metadata/
+/db/
+/incremental_db/
+
+#Ignore compilation file, except .pof and .sof:
+/output_files/*
+!/output_files/*.spf
+!/output_files/*.stp
+!/output_files/*.sof
+!/output_files/*.pof
+!/output_files/*.jic
+!/output_files/*.hexout
+
+#Ignore earlier saved .sof and .jic:
+/hexout/
+
+#Ignore other files:
+*.zip
+*.rar
+*.exe
+
+#Ignore trash files(.bak, e.t.c.):
+*.bak
+*.csv
+*.rpt
+db/LED.qns
+db/LED.sas
