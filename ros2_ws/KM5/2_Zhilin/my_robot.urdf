@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="my_robot">
+  <material name="body_blue">
+    <color rgba="0.12 0.42 0.82 1" />
+  </material>
+  <material name="wheel_dark">
+    <color rgba="0.12 0.12 0.14 1" />
+  </material>
+  <material name="caster_gray">
+    <color rgba="0.65 0.67 0.70 1" />
+  </material>
+  <material name="sensor_orange">
+    <color rgba="1 0.48 0.08 1" />
+  </material>
+  <!-- Dimensions in meters; X forward, Y left, Z up. Variant 2. -->
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.360 0.240 0.080" />
+      </geometry>
+      <material name="body_blue" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.360 0.240 0.080" />
+      </geometry>
+    </collision>
+  </link>
+  <!-- Cylinders have local Z axes; rotate visual/collision by pi/2 about X to align with Y. -->
+  <link name="left_wheel">
+    <visual>
+      <origin xyz="0 0 0" rpy="1.570796326794897 0 0" />
+      <geometry>
+        <cylinder radius="0.070" length="0.030" />
+      </geometry>
+      <material name="wheel_dark" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.570796326794897 0 0" />
+      <geometry>
+        <cylinder radius="0.070" length="0.030" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="left_wheel" />
+    <origin xyz="-0.090 0.145 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="right_wheel">
+    <visual>
+      <origin xyz="0 0 0" rpy="1.570796326794897 0 0" />
+      <geometry>
+        <cylinder radius="0.070" length="0.030" />
+      </geometry>
+      <material name="wheel_dark" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="1.570796326794897 0 0" />
+      <geometry>
+        <cylinder radius="0.070" length="0.030" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="right_wheel" />
+    <origin xyz="-0.090 -0.145 0" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="caster">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.030" />
+      </geometry>
+      <material name="caster_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <sphere radius="0.030" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="caster_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="caster" />
+    <origin xyz="0.090 0 -0.040" rpy="0 0 0" />
+  </joint>
+  <link name="sensor">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.030" length="0.040" />
+      </geometry>
+      <material name="sensor_orange" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.030" length="0.040" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="sensor_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="sensor" />
+    <origin xyz="0.090 -0.060 0.060" rpy="0 0 0" />
+  </joint>
+</robot>
