@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<robot name="variant_3_robot">
+  <!-- Materials -->
+  <material name="blue"><color rgba="0.15 0.40 0.85 1"/></material>
+  <material name="black"><color rgba="0.12 0.12 0.12 1"/></material>
+  <material name="gray"><color rgba="0.65 0.65 0.65 1"/></material>
+  <material name="red"><color rgba="0.85 0.10 0.10 1"/></material>
+
+  <!-- Chassis: origin at its geometric center -->
+  <link name="base_link">
+    <visual>
+      <geometry><box size="0.5 0.32 0.12"/></geometry>
+      <material name="blue"/>
+    </visual>
+  </link>
+
+  <!-- Left wheel -->
+  <link name="left_wheel_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="-1.57079632679 0 0"/>
+      <geometry><cylinder radius="0.1" length="0.05"/></geometry>
+      <material name="black"/>
+    </visual>
+  </link>
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="left_wheel_link"/>
+    <origin xyz="-0.125 0.195 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <!-- Right wheel -->
+  <link name="right_wheel_link">
+    <visual>
+      <origin xyz="0 0 0" rpy="-1.57079632679 0 0"/>
+      <geometry><cylinder radius="0.1" length="0.05"/></geometry>
+      <material name="black"/>
+    </visual>
+  </link>
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="right_wheel_link"/>
+    <origin xyz="-0.125 -0.195 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <!-- Front caster -->
+  <link name="caster_link">
+    <visual>
+      <geometry><sphere radius="0.05"/></geometry>
+      <material name="gray"/>
+    </visual>
+  </link>
+  <joint name="caster_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="caster_link"/>
+    <origin xyz="0.125 0 -0.05" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Rear-left sensor -->
+  <link name="sensor_link">
+    <visual>
+      <geometry><cylinder radius="0.045" length="0.06"/></geometry>
+      <material name="red"/>
+    </visual>
+  </link>
+  <joint name="sensor_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="sensor_link"/>
+    <origin xyz="-0.125 0.08 0.09" rpy="0 0 0"/>
+  </joint>
+</robot>
